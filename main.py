@@ -1,7 +1,7 @@
 """Cat excuse for knocking it over: one line to /output/entry.txt."""
 import os
 
-LINE = "It had been sitting on that edge looking at me for six years — I finally accepted its resignation."
+LINE = "'It started it,' I told the rug — that vase had stared at me from the edge for six years, so today I finally accepted its resignation."
 
 
 def main() -> None:
